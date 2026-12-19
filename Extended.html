@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEase</title>
+    <style>
+        body,
+        h2,
+        p {
+            margin: 0;
+        }
+
+        nav {
+            background-color: #222;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            padding: 12px;
+        }
+
+        a {
+            color: white;
+            text-decoration: none;
+            margin: 10px;
+        }
+
+        .actions {
+            font-weight: bold;
+            padding: 10px;
+        }
+
+        #toggle {
+            display: none;
+        }
+
+        .hamburger {
+            font-size: 30px;
+            cursor: pointer;
+        }
+
+        .links {
+            display: none;
+            background-color: #333;
+            width: 100%;
+            text-align: center;
+            padding: 10px 0;
+            order: 1;
+        }
+
+        .links a {
+            display: block;
+            padding: 5px;
+        }
+
+        #toggle:checked~.links {
+            display: block;
+        }
+
+        .content {
+            display: none;
+        }
+
+        @media (min-width: 769px) {
+            .hamburger {
+                display: none;
+            }
+
+            .links {
+                display: block;
+                width: auto;
+                background-color: #222;
+                order: 0;
+            }
+
+            .links a {
+                display: inline-block;
+                padding: 0;
+            }
+
+            .content {
+                display: block;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <nav>
+        <div class="logo">ShopEase</div>
+        <input type="checkbox" id="toggle">
+        <label for="toggle" class="hamburger">&#9776;</label>
+        
+        <div class="links">
+            <a href="#">Home</a>
+            <a href="#">Products</a>
+            <a href="#">Categories</a>
+            <a href="#">Deals</a>
+            <a href="#">Contact</a>
+        </div>
+
+        <div class="actions">
+            <a href="#">Cart &#128722;</a>
+            <a href="#">Login</a>
+        </div>
+    </nav>
+
+    <div class="content">
+        <h2>Welcome to ShopEase!</h2>
+        <p>Your one-stop destination for all shopping needs.</p>
+    </div>
+</body>
+
+</html>
