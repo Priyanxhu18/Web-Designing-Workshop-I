@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio</title>
+    <style>
+        body {
+            background-color: lightblue;
+            font-family: Times New Roman, serif;
+        }
+
+        .card {
+            width: 850px;
+            margin: 80px;
+            background-color: white;
+            border-radius: 15px;
+            box-shadow: 0px 4px 12px gray;
+            overflow: hidden;
+        }
+
+        nav {
+            background-color: navy;
+            text-align: center;
+            padding: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 20px;
+        }
+
+        nav a:hover {
+            color: yellow;
+        }
+
+        .container {
+            display: flex;
+        }
+
+        .left {
+            width: 35%;
+            background-color: aliceblue;
+            text-align: center;
+            padding: 25px;
+        }
+
+        .right {
+            width: 65%;
+            padding: 25px;
+        }
+
+        img {
+            width: 160px;
+            height: 160px;
+            border-radius: 50%;
+            border: 3px solid navy;
+            object-fit: cover;
+            object-position: center 20%;
+        }
+
+        h1,
+        h2 {
+            color: navy;
+        }
+
+        button {
+            background-color: navy;
+            color: white;
+            border: none;
+            padding: 10px 18px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: royalblue;
+        }
+
+        footer {
+            background-color: navy;
+            color: white;
+            text-align: center;
+            padding: 12px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="card" id="home">
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#project">Project</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="container">
+            <div class="left">
+                <img src="Priyanshu Image.jpeg" alt="Profile Photo">
+                <h1>Priyanshu Singh</h1>
+                <p>B.Tech CSE Student</p>
+
+                <hr>
+
+                <h2 id="contact">Contact Info</h2>
+                <p>priyanshu@example.com</p>
+                <p>+91 9876543210</p>
+                <p>Ghaziabad, UP</p>
+
+            </div>
+
+            <div class="right">
+                <h2 id="about">About Me</h2>
+                <p>I am a first-year Computer Science student
+                    at ABES Engineering College. I am passionate
+                    about programming and web development.</p>
+                <hr>
+
+                <h2 id="skills">Technical Skills</h2>
+
+                <button>HTML</button>
+                <button>CSS</button>
+                <button>C++</button>
+                <button>GitHub</button>
+
+                <hr>
+                <h2 id="project">Academic Project</h2>
+                <h3>Student Registration Form</h3>
+                <p>Designed a student registration form using
+                    HTML and CSS to collect student details.</p>
+            </div>
+        </div>
+        <footer>
+            &copy; 2026 Priyanshu Singh. All Rights Reserved.
+        </footer>
+    </div>
+</body>
+
+</html>
